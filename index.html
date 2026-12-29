@@ -14,7 +14,7 @@ a{color:inherit;text-decoration:none}h1,h2,p{margin:0}h2{font-size:28px;font-wei
 svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
 :focus-visible{outline:3px solid var(--c);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media(min-width:900px){body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px)}}
+header,main{width:100%;max-width:480px;margin-inline:auto}
 </style></head><body>
 <style>
 header{position:relative;height:min(620px,86svh);min-height:520px;background:linear-gradient(#14101066,#1410101a 45%,#141010 100%),url(img/capa.jpg) 40% 100%/cover;text-align:center;padding:84px 24px 0}
@@ -24,7 +24,6 @@ header h1{font-size:21px;font-weight:700;line-height:1.25}header p{margin-top:6p
 #share{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:1px solid #fff5eb80;background:#14101099;color:var(--c);display:grid;place-items:center;cursor:pointer}
 #share svg{width:20px;height:20px}
 #ok{position:absolute;top:26px;right:74px;font-size:14px}
-@media(min-width:900px){header{position:sticky;top:0;height:100vh}}
 </style>
 <header>
 <button id="share" aria-label="Compartilhar"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button><span id="ok" role="status"></span>
@@ -41,7 +40,6 @@ nav a:active{transform:scale(.98)}
 nav a.on{background:var(--r);color:#fff;min-height:88px}
 nav b{display:block;font-size:18px;font-weight:700;line-height:1.25}nav .on b{font-size:21px}nav small{font-size:14px}
 nav span{flex:1}nav svg:last-child{width:20px;height:20px}
-@media(min-width:900px){nav{margin-top:0;padding-top:48px}}
 </style>
 <nav aria-label="Links">
 <a class="on" href="https://pedido.anota.ai/loja/loucura-sushi-bar-2?utm_source=instagram&utm_medium=bio&utm_campaign=link_bio"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6.500a3 3 0 0 1 6 0V8"/></svg><span><b>Pedir delivery</b><small>Faça seu pedido online</small></span><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></a>
